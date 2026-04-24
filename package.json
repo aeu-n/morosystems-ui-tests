@@ -1,0 +1,36 @@
+{
+  "name": "morosystems-ui-tests",
+  "version": "1.0.0",
+  "description": "MoroSystems UI automation – Playwright + TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test",
+    "test:ui:chromium": "playwright test --project=chromium",
+    "test:ui:firefox": "playwright test --project=firefox",
+    "test:ui:webkit": "playwright test --project=webkit",
+    "test:ui:smoke": "playwright test --grep @smoke",
+    "test:ui:headed": "playwright test --headed",
+    "test:ui:ui-mode": "playwright test --ui",
+    "codegen:google": "playwright codegen https://www.google.com",
+    "codegen:careers": "playwright codegen https://www.morosystems.cz/kariera/",
+    "report:html": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "dotenv": "^17.4.2",
+    "eslint": "^9.39.4",
+    "eslint-plugin-playwright": "^2.10.2",
+    "jiti": "^2.6.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.59.0"
+  }
+}
